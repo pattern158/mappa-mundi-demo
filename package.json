@@ -6,7 +6,9 @@
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "build": "vue-tsc --noEmit && vite build",
-    "preview": "vite preview --host 0.0.0.0"
+    "preview": "vite preview --host 0.0.0.0",
+    "deploy:staging": "pnpm run build && wrangler deploy",
+    "deploy:prod": "CLOUDFLARE_ENV=production pnpm run build && wrangler deploy"
   },
   "dependencies": {
     "d3-geo": "^3.1.2",
@@ -15,6 +17,7 @@
     "world-atlas": "^2.0.2"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.72.3",
     "@types/d3-geo": "^3.1.1",
     "@types/geojson": "^7946.0.16",
     "@types/topojson-client": "^3.1.5",
@@ -22,6 +25,7 @@
     "@vitejs/plugin-vue": "^6.1.2",
     "typescript": "^5.9.3",
     "vite": "^8.4.4",
-    "vue-tsc": "^3.4.3"
+    "vue-tsc": "^3.4.3",
+    "wrangler": "^4.176.0"
   }
 }

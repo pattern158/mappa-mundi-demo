@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Staging: `pnpm deploy:staging` -> https://mappa-mundi-demo.xhiris.workers.dev
+  // Prod/demo: `pnpm deploy:prod` -> https://mappa.pattern158.solutions
+  "name": "mappa-mundi-demo",
+  "compatibility_date": "2026-12-16",
+  "observability": { "enabled": true },
+  "assets": { "not_found_handling": "single-page-application" },
+  "env": {
+    "production": {
+      "workers_dev": false,
+      "routes": [{ "pattern": "mappa.pattern158.solutions", "custom_domain": true }]
+    }
+  }
+}
