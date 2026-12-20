@@ -14,22 +14,34 @@ const size = 560;
 const proj = geoOrthographic().scale(size / 2 - 6).translate([size / 2, size / 2]).rotate([10, -25]);
 let raf = 0, last = 0, dragging = false, moved = 0, lx = 0, ly = 0, anim: { from: number[]; to: number[]; t: number } | null = null;
 
+const css = () => getComputedStyle(document.documentElement);
+let hatchKey = "", hatch: CanvasPattern | null = null;
+function hatchFor(ctx: CanvasRenderingContext2D, color: string) { // non-colour cue: diagonal stripes on the selected country
+  if (hatchKey !== color) {
+    const p = document.createElement("canvas"); p.width = p.height = 8; const x = p.getContext("2d")!;
+    x.strokeStyle = color; x.lineWidth = 2; x.beginPath(); x.moveTo(0, 8); x.lineTo(8, 0); x.moveTo(-2, 2); x.lineTo(2, -2); x.moveTo(6, 10); x.lineTo(10, 6); x.stroke();
+    hatch = ctx.createPattern(p, "repeat"); hatchKey = color;
+  }
+  return hatch!;
+}
 function draw() {
+  const k = css(), v = (n: string) => k.getPropertyValue(n).trim();
   const c = canvas.value!; const ctx = c.getContext("2d")!;
   const dpr = window.devicePixelRatio || 1;
   if (c.width !== size * dpr) { c.width = size * dpr; c.height = size * dpr; }
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   ctx.clearRect(0, 0, size, size);
   const path = geoPath(proj, ctx);
-  ctx.beginPath(); path({ type: "Sphere" }); ctx.fillStyle = "#dbe9f6"; ctx.fill();
-  ctx.beginPath(); path(geoGraticule10()); ctx.strokeStyle = "#b9cfe3"; ctx.lineWidth = 0.5; ctx.stroke();
+  ctx.beginPath(); path({ type: "Sphere" }); ctx.fillStyle = v("--g-ocean"); ctx.fill();
+  ctx.beginPath(); path(geoGraticule10()); ctx.strokeStyle = v("--g-grat"); ctx.lineWidth = 0.5; ctx.stroke();
   for (const f of countries) {
-    const feat = props.featured.includes(f.id);
+    const feat = props.featured.includes(f.id), sel = f.id === props.selected;
     ctx.beginPath(); path(f);
-    ctx.fillStyle = f.id === props.selected ? "#7a1f5c" : feat ? "#c2410c" : "#f3efe6";
-    ctx.fill(); ctx.strokeStyle = feat ? "#4a1d0a" : "#a39b8b"; ctx.lineWidth = feat ? 1.2 : 0.4; ctx.stroke();
+    ctx.fillStyle = sel ? v("--g-sel") : feat ? v("--g-feat") : v("--g-land"); ctx.fill();
+    if (sel) { ctx.fillStyle = hatchFor(ctx, v("--g-sel-line")); ctx.fill(); }
+    ctx.strokeStyle = sel ? v("--g-sel-line") : feat ? v("--g-feat-line") : v("--g-land-line"); ctx.lineWidth = sel ? 3 : feat ? 1.2 : 0.4; ctx.stroke();
   }
-  ctx.beginPath(); path({ type: "Sphere" }); ctx.strokeStyle = "#1f3a5f"; ctx.lineWidth = 1.5; ctx.stroke();
+  ctx.beginPath(); path({ type: "Sphere" }); ctx.strokeStyle = v("--g-rim"); ctx.lineWidth = 1.5; ctx.stroke();
 }
 function tick(t: number) {
   const dt = Math.min(t - last, 50); last = t;

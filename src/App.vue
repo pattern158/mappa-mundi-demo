@@ -1,9 +1,14 @@
 <script setup lang="ts">
-import { computed, ref } from "vue";
+import { computed, ref, watch } from "vue";
 import data from "./data/countries.json";
 import type { Country } from "./types";
 import Globe from "./components/Globe.vue";
 
+const themes = { vellum: "Ebstorf vellum", almanac: "Almanac", nightchart: "Night chart" } as const;
+type Theme = keyof typeof themes;
+const saved = localStorage.getItem("theme") as Theme | null;
+const theme = ref<Theme>(saved && saved in themes ? saved : "vellum");
+watch(theme, (t) => { document.documentElement.dataset.theme = t; localStorage.setItem("theme", t); }, { immediate: true });
 const countries = data.countries as Country[];
 const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const spinning = ref(!reduced);
@@ -24,6 +29,8 @@ const status = computed(() => selected.value ? `Showing ${selected.value.name}: 
     <p class="disclaimer">An independent prototype by Dan Novak (Pattern 158), inspired by the Mappa Mundi project. Not affiliated.</p>
   </header>
   <main>
+    <p class="theme"><label for="theme">Colour theme</label>
+      <select id="theme" v-model="theme"><option v-for="(name, key) in themes" :key="key" :value="key">{{ name }}</option></select></p>
     <h1>A women's history atlas <span class="sub">prototype, three countries</span></h1>
     <p class="lede">Choose a country on the globe or from the list to see one indicator and some women worth knowing about. Every fact links to its source.</p>
     <div class="layout">

@@ -1,0 +1,28 @@
+/* Three themes as CSS custom properties. scripts/contrast.mjs parses this file. */
+:root, [data-theme="vellum"] { /* Ebstorf vellum (default) */
+  color-scheme: light;
+  --bg:#efe2c4; --card:#f8f0db; --ink:#2a1b10; --muted:#5a4532; --line:#b79f78;
+  --accent:#8a2a17; --on-accent:#fbf3e0; --btn-bg:#f8f0db; --link:#1b4a7a; --focus:#1b4a7a; --focus-halo:#f8f0db;
+  --banner-bg:#2a1b10; --banner-fg:#f8f0db;
+  --metric-bg:#efe2c4; --metric-line:#8a2a17; --tag-ink:#2a1b10; --tag-bg:#e2d1ab; --tag-show:#e5b84a; --tag-review:#f0b9a8;
+  --g-ocean:#a9c6c3; --g-grat:#7fa3a0; --g-rim:#2a1b10; --g-land:#f6ecd2; --g-land-line:#7a6a50;
+  --g-feat:#b5361d; --g-feat-line:#2a1b10; --g-sel:#22487a; --g-sel-line:#f8f0db;
+}
+[data-theme="almanac"] { /* Almanac: teal-on-white block-print */
+  color-scheme: light;
+  --bg:#ffffff; --card:#eaf6f7; --ink:#0f3a42; --muted:#3b646b; --line:#4d8f96;
+  --accent:#14636d; --on-accent:#ffffff; --btn-bg:#ffffff; --link:#0a5560; --focus:#0f3a42; --focus-halo:#ffffff;
+  --banner-bg:#0f3a42; --banner-fg:#ffffff;
+  --metric-bg:#ffffff; --metric-line:#14636d; --tag-ink:#0f3a42; --tag-bg:#b5dee1; --tag-show:#ffd98a; --tag-review:#f6c1b3;
+  --g-ocean:#b5dee1; --g-grat:#7fbcc2; --g-rim:#0f3a42; --g-land:#ffffff; --g-land-line:#4d8f96;
+  --g-feat:#14636d; --g-feat-line:#0f3a42; --g-sel:#b8391c; --g-sel-line:#ffffff;
+}
+[data-theme="nightchart"] { /* Night chart: bold dark, amber like a nautical-chart lamp */
+  color-scheme: dark;
+  --bg:#0c1a2b; --card:#14283f; --ink:#f4efe3; --muted:#b9c5d3; --line:#3d5a7a;
+  --accent:#ffb703; --on-accent:#0c1a2b; --btn-bg:#14283f; --link:#8fd0ff; --focus:#ffd166; --focus-halo:#0c1a2b;
+  --banner-bg:#ffb703; --banner-fg:#0c1a2b;
+  --metric-bg:#0c1a2b; --metric-line:#ffb703; --tag-ink:#0c1a2b; --tag-bg:#bcd6f0; --tag-show:#ffd166; --tag-review:#ff9d8a;
+  --g-ocean:#0e2f52; --g-grat:#24527f; --g-rim:#8fd0ff; --g-land:#2c4a6b; --g-land-line:#7f9bb8;
+  --g-feat:#ff7a59; --g-feat-line:#fff3e0; --g-sel:#ffd166; --g-sel-line:#0c1a2b;
+}
