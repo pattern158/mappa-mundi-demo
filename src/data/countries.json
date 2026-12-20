@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "title": "Women's history atlas prototype",
+    "generated": "2026-12-20",
+    "note": "Every figure and person below was checked against the linked source on 2026-12-20. Summaries paraphrase the cited Wikipedia lead/article text. Entries with needsReview=true are Showcase picks awaiting Dan Novak's review; they make no claim about Sandi Toksvig's Almanac."
+  },
+  "countries": [
+    {
+      "id": "GBR", "numeric": "826", "name": "United Kingdom", "qid": "Q145",
+      "metric": {
+        "label": "Female labour-force participation",
+        "value": 57.3, "unit": "% of women aged 15+", "year": 2025,
+        "note": "Modeled ILO estimate. The same indicator is used for all three countries so they can be compared; a gender pay gap series was not retrieved in this prototype.",
+        "source": { "label": "World Bank / ILO, SL.TLF.CACT.FE.ZS", "url": "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=GB" }
+      },
+      "people": [
+        {
+          "id": "ada-lovelace", "name": "Ada Lovelace", "qid": "Q7259", "born": 1815, "died": 1852, "field": "math",
+          "summary": "English mathematician and writer, chiefly known for her work on Charles Babbage's proposed mechanical general-purpose computer, the Analytical Engine. She was the first to recognise that the machine had applications beyond pure calculation. She is often considered the first computer programmer.",
+          "showcase": false, "needsReview": false,
+          "sources": [ { "label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Ada_Lovelace" }, { "label": "Wikidata Q7259", "url": "https://www.wikidata.org/wiki/Q7259" } ]
+        },
+        {
+          "id": "hertha-ayrton", "name": "Hertha Ayrton", "qid": "Q17522", "born": 1854, "died": 1923, "field": "engineering",
+          "summary": "British electrical engineer, physicist, mathematician, inventor and suffragist. Her research on electric arc lighting and the formation of sand ripples earned her the Royal Society's Hughes Medal in 1906. During the First World War she invented a fan designed to clear poison gas from the trenches.",
+          "showcase": true, "needsReview": true,
+          "reviewNote": "Showcase pick: an engineer-inventor less widely known than Lovelace or Franklin. Dan to confirm it fits the Almanac spirit; no Almanac claim is made.",
+          "sources": [ { "label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Hertha_Ayrton" }, { "label": "Wikidata Q17522", "url": "https://www.wikidata.org/wiki/Q17522" } ]
+        },
+        {
+          "id": "rosalind-franklin", "name": "Rosalind Franklin", "qid": "Q7474", "born": 1920, "died": 1958, "field": "science",
+          "summary": "English chemist and X-ray crystallographer whose work was central to understanding the molecular structures of DNA, RNA, viruses, coal and graphite. Her contributions to the discovery of the structure of DNA were largely unrecognised during her life.",
+          "showcase": false, "needsReview": false,
+          "sources": [ { "label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Rosalind_Franklin" }, { "label": "Wikidata Q7474", "url": "https://www.wikidata.org/wiki/Q7474" } ]
+        }
+      ]
+    },
+    {
+      "id": "USA", "numeric": "840", "name": "United States", "qid": "Q30",
+      "metric": {
+        "label": "Female labour-force participation",
+        "value": 56.3, "unit": "% of women aged 15+", "year": 2025,
+        "note": "Modeled ILO estimate. The same indicator is used for all three countries so they can be compared; a gender pay gap series was not retrieved in this prototype.",
+        "source": { "label": "World Bank / ILO, SL.TLF.CACT.FE.ZS", "url": "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=US" }
+      },
+      "people": [
+        {
+          "id": "grace-hopper", "name": "Grace Hopper", "qid": "Q11641", "born": 1906, "died": 1992, "field": "math",
+          "summary": "American computer scientist and US Navy officer who retired in 1986 as a rear admiral (lower half). She was a technical consultant to the 1959 committee that defined COBOL, and her FLOW-MATIC language influenced it. She is often credited with creating the first compiler. She was awarded the Presidential Medal of Freedom posthumously in 2016.",
+          "showcase": false, "needsReview": false,
+          "sources": [ { "label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Grace_Hopper" }, { "label": "Wikidata Q11641", "url": "https://www.wikidata.org/wiki/Q11641" } ]
+        },
+        {
+          "id": "margaret-hamilton", "name": "Margaret Hamilton", "qid": "Q11628", "born": 1936, "died": 2026, "field": "engineering",
+          "summary": "American computer scientist who directed the Software Engineering Division at the MIT Instrumentation Laboratory and led development of the on-board flight software for NASA's Apollo Guidance Computer. She has been credited with naming the discipline of software engineering. She received the Presidential Medal of Freedom in 2016.",
+          "showcase": false, "needsReview": true,
+          "reviewNote": "Death year 2026 comes from Wikipedia and Wikidata as of 2026-12-20; please confirm before it is shown to anyone.",
+          "sources": [ { "label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)" }, { "label": "Wikidata Q11628", "url": "https://www.wikidata.org/wiki/Q11628" } ]
+        },
+        {
+          "id": "katherine-johnson", "name": "Katherine Johnson", "qid": "Q11740", "born": 1918, "died": 2020, "field": "math",
+          "summary": "American mathematician and human computer whose calculations of orbital mechanics as a NASA employee were critical to the success of the first and subsequent US crewed spaceflights. During a 33-year career at NASA and its predecessor she helped pioneer the use of computers for tasks previously done by hand.",
+          "showcase": false, "needsReview": false,
+          "sources": [ { "label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Katherine_Johnson" }, { "label": "Wikidata Q11740", "url": "https://www.wikidata.org/wiki/Q11740" } ]
+        },
+        {
+          "id": "alice-ball", "name": "Alice Ball", "qid": "Q16059113", "born": 1892, "died": 1916, "field": "medicine",
+          "summary": "Black American chemist whose work produced the first effective treatment for Hansen's disease, better known as leprosy. She was born in Seattle, Washington, and excelled in the sciences at school.",
+          "showcase": true, "needsReview": true,
+          "reviewNote": "Showcase pick: a short-lived career with outsized impact. Dan to confirm it fits the Almanac spirit; no Almanac claim is made.",
+          "sources": [ { "label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Alice_Ball" }, { "label": "Wikidata Q16059113", "url": "https://www.wikidata.org/wiki/Q16059113" } ]
+        }
+      ]
+    },
+    {
+      "id": "AFG", "numeric": "004", "name": "Afghanistan", "qid": "Q889",
+      "metric": {
+        "label": "Female labour-force participation",
+        "value": 5.1, "unit": "% of women aged 15+", "year": 2025,
+        "note": "Modeled ILO estimate. Used because a comparable gender pay gap series was not retrieved for Afghanistan. Women's access to work and education in Afghanistan is severely restricted at present.",
+        "source": { "label": "World Bank / ILO, SL.TLF.CACT.FE.ZS", "url": "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=AF" }
+      },
+      "people": [
+        {
+          "id": "sima-samar", "name": "Sima Samar", "qid": "Q262364", "born": 1957, "died": null, "field": "medicine",
+          "summary": "Afghan physician who earned a medical degree from Kabul University in 1982 and treated patients in remote areas. In 1989 she founded the Shuhada Organization and clinic in Quetta, Pakistan, dedicated to health care for Afghan women and girls. She later served as Minister of Women's Affairs and chaired the Afghanistan Independent Human Rights Commission from 2002 to 2019.",
+          "showcase": false, "needsReview": false,
+          "sources": [ { "label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Sima_Samar" }, { "label": "Wikidata Q262364", "url": "https://www.wikidata.org/wiki/Q262364" } ]
+        },
+        {
+          "id": "roya-mahboob", "name": "Roya Mahboob", "qid": "Q7373553", "born": null, "died": null, "field": "engineering",
+          "summary": "Afghan technology entrepreneur from Herat who co-founded the Afghan Citadel Software Company in 2010. In 2012 she established the Digital Citizen Fund to improve Afghan women's technological and financial literacy, and she co-founded the Afghan Girls Robotics Team. She was named to TIME's 100 Most Influential People in 2013.",
+          "showcase": true, "needsReview": true,
+          "reviewNote": "Showcase pick. Birth year is not stated in the Wikipedia article, so it is left blank. Dan to confirm fit; no Almanac claim is made.",
+          "sources": [ { "label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Roya_Mahboob" }, { "label": "Wikidata Q7373553", "url": "https://www.wikidata.org/wiki/Q7373553" } ]
+        },
+        {
+          "id": "meena-keshwar-kamal", "name": "Meena Keshwar Kamal", "qid": "Q465872", "born": 1956, "died": 1987, "field": "other",
+          "summary": "Afghan women's rights activist and political activist who founded the Revolutionary Association of the Women of Afghanistan (RAWA). She was assassinated in 1987. Included as the one non-STEM entry for this country.",
+          "showcase": false, "needsReview": false,
+          "sources": [ { "label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Meena_Keshwar_Kamal" }, { "label": "Wikidata Q465872", "url": "https://www.wikidata.org/wiki/Q465872" } ]
+        }
+      ]
+    }
+  ]
+}
